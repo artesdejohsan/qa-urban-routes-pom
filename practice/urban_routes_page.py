@@ -2,7 +2,6 @@ from selenium.webdriver.common.by import By
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.webdriver.support.wait import WebDriverWait
 
-
 class UrbanRoutesPage:
     FROM_LOCATOR = (By.ID, "from")
     TO_LOCATOR = (By.ID, "to")

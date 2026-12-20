@@ -1,7 +1,7 @@
 from selenium import webdriver
 from urban_routes_page import UrbanRoutesPage
 
-SERVER_URL = "SERVER URL"
+SERVER_URL = "https://cnt-d0f7a505-3ade-44c5-9e70-de092a889c70.containerhub.tripleten-services.com?lng=es"
 
 
 def test_camping_step():
